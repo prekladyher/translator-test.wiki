@@ -1,0 +1,1 @@
+Podkladový projekt pro vyhodnocení kvalit DeepL překladu.
