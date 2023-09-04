@@ -245,4 +245,6 @@ liší v 2600 řádcích. Celkem zajímavá shoda na to, že čistý DeepL z ang
 Squiee obviňuje Pařanský ráj z ukradení překladu. Nevšimla si, že ten "jediný soubor, ve kterém se překlad zásadně liší" je
 zkopírovaný od nás. Píšu jí o tom komentář pod video, kde ji zároveň pošťouchnu ohledně fontů... komentář mi smazala :/.
 
-Beru popcorn a jdu sledovat, co se bude dít dál.
+Beru popcorn a jdu sledovat, co se bude dít dál... 
+
+...ve skutečnosti musím pokračovat na přípravě projektu, aby mohli začít pracovat naši překladatelé :).
