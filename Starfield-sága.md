@@ -171,3 +171,35 @@ jsem si vyfiltroval záznamy, kterých se chyba týká - celkem 3000 záznamů. 
 vzniká verze starfield-deepl-0.0.2.zip a já s tím končím.
 
 Vypadá to, že nikdo rychlejší nebyl. Jsem zvědavý, jak si s tím poradí ostatní týmy.
+
+----
+
+## Sobota 00:36
+
+Streamerka Squiee uvolňuje svoji verzi češtiny. Jsem zvědavý, jak se bude lišit od té naší... stahuji instalátor. Ten spouštět
+nehodlám, ale naštěstí jde rozbalit.
+
+Struktura češtiny je totožná s tou naší. Obsah `StarfieldCustom.ini` je minimalistický - zcela jistě inspirace naším překladem,
+protože google tohle nenapoví. Soubory s fonty (SWF a GFX) jsou naše. V README jako autoři nejsme :/.
+
+Překlad se kupodivu radikálně liší. Asi překládala z jiného jazyku. Dle jejích slov si naprogramovala nějakou chytristiku, ale
+ono toho zase moc vymyslet nejde. Nicméně má asi nějakou překladovou paměť, kterou použila. A zcela jistě věnovala čas projití
+`translate_en.txt` (to, co se nám dělat nechtělo).
+
+
+## Neděle 10:00
+
+Vychází čeština od Pařanského ráje. Stahuji a koukám, jak ji dělali. Soubor s nastavením je totožný, to se dalo čekat. Překlad
+uživatelského rozhraní `Translate_en.txt` je 1:1 ten od nás, stejně tak fonty. Hlavní soubory překladu mají koncovku velkými
+písmeny - museli to prohnat nějakým starším nástrojem, Starfield má vše malými.
+
+Překlad jako takový se od toho našeho liší v základním souboru s 48000 řádky ve zhruba 28000 řádcích. S překladem od Squiee se
+liší 2600 řádcích. Celkem zajímavá shoda na to, že čistý DeepL z angličtiny je ten náš :).
+
+## Neděle večer
+
+Squiee obviňuje Pařanský ráj z ukradení překladu. Nevšimla si, že ten "jediný soubor, ve kterém se překlad zásadně liší" je
+zkopírovaný od nás. Píšu jí o tom komentář pod video, kde ji zároveň pošťouchnu ohledně fontů... komentář mi smazala :/.
+
+Beru popcorn a jdu sledovat, co se bude dít dál.
+
