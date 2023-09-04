@@ -23,9 +23,9 @@ Jsou dvě hodiny a Steam začal dekryptovat dopředu stažené soubory... snad t
 
 Všechno nainstalováno, tlačítko "PLAY" na Steamu chybí! Chvilka paniky... restart Steamu nepomáhá... snad to půjde spustit napřímo přes Starfield.exe.
 
-Před spuštěním ještě kontroluji záznamy ve Windows registrech a složky v `~/Documents/My Games`. V několik Starfield záznamů, ale všechny jsou
-z Xbox verze, kterou mám staženou taky (tu ale nemám s předběžným přístupem). V domovské složce není nic... to mi jen potvrzuje, že si hra nejspíš
-vše zaregistruje a pozakládá až s prvním spuštěním (stejně se chovaly i předchozí hry na Creation Engine).
+Před spuštěním ještě kontroluji záznamy ve Windows registrech a složky v `~/Documents/My Games`. V registrech je několik Starfield záznamů,
+ale všechny jsou z Xbox verze, kterou mám staženou taky (tu ale nemám s předběžným přístupem). V domovské složce není nic... to mi jen
+potvrzuje, že si hra nejspíš vše zaregistruje a pozakládá až s prvním spuštěním (stejně se chovaly i předchozí hry na Creation Engine).
 
 ![image](https://github.com/prekladyher/translator-test/assets/2012726/780232fc-c6de-4ca6-b117-23c5e6e52ee9)
 
