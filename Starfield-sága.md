@@ -91,8 +91,8 @@ to je o 1000 NS méně, než má Baldurs Gate 3... ale DLC to určitě doženou 
 
 ## Pátek 03:50
 
-Vzal jsem skript pro generování DeepL podkladů a kontroluji, zda ho bude nutné nějak upravovat. Skript transformuje překlady do nahrazuje
-klíčové výrazy entitami, které DeepL nechává nepřeložené a kouskuje překlad do souborů o maximální velikosti 1000000 znaků (limit DeepL).
+Vzal jsem skript pro generování DeepL podkladů a kontroluji, zda ho bude nutné nějak upravovat. Skript transformuje nahrazuje klíčové
+výrazy entitami, které DeepL nechává nepřeložené a kouskuje překlad do souborů o maximální velikosti 1000000 znaků (limit DeepL).
 Starfield se oproti Pillarsům liší v tom, že používá v překladech HTML - musím skript tedy malinko upravit.
 
 Ve výsledku končím se 17 soubory, které budu muset postupně přes uživatelské rozhraní DeepL nechat přeložit... každý soubor trvá několik
