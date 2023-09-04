@@ -151,6 +151,8 @@ Vzpomněl jsem si na záhadný soubor `fonts_en.gfx`... a hele, ono to jde otev�
 provádím stejnou úpravu jako u SWF, ukládám změny a spouštím hru znovu. Haleluja, české fonty fungují! V konfiguraci pro fonty
 `fontconfig_en.txt` přidávám povolené znaky pro jméno hráčské postavy.
 
+![image](https://github.com/prekladyher/translator-test/assets/2012726/8cd93df6-dad3-48cd-bd11-6e46e546a42b)
+
 
 ## Pátek 10:30
 
