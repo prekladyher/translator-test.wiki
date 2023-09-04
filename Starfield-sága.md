@@ -9,7 +9,7 @@ Primární motivací je ukázat, že to není složité a sekundární je sebrat
 ## Pátek 01:00
 
 Čekání je dlouhé... hru jsem si koupil na Steamu už před několika měsíci. Věděl jsem, co budu dneska dělat. To jsem nicméně nevěděl, že Premium
-edici dostanu i k nové grafické kartě. Takže mám hru dvakrát... no nic, dostane to později nějaký člen překladatelského týmu.
+edici dostanu i k novému procesoru. Takže mám hru dvakrát... no nic, dostane to později nějaký člen překladatelského týmu.
 
 
 ## Pátek 02:00
