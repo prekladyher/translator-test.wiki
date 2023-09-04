@@ -1,20 +1,20 @@
-# Jak vypadalo mé 1. září 2023
+# Jak vypadala tvorba DeepL překladu
 
-## 00:00 
+## Pátek 00:00 
 
 Je půlnoc a já vím, že mě rozhodně dnes nečeká spánek. Ve dvě ráno totiž vychází Starfield a já chci co nejdříve vydat strojový překlad.
 Primární motivací je ukázat, že to není složité a sekundární je sebrat jiným týmům možnost bít se v hruď, jak jsou oni dobří a my dinosauři, kterým ujel vlak :).
 
-## 01:00
+## Pátek 01:00
 
 Čekání je dlouhé... hru jsem si koupil na Steamu už před několika měsíci. Věděl jsem, co budu dneska dělat. To jsem nicméně nevěděl, že v Premium
 edici dostanu i ke grafické kartě. Takže mám hru dvakrát... no nic, dostane to později nějaký člen překladatelského týmu.
 
-## 02:00
+## Pátek 02:00
 
 Jsou dvě hodiny a Steam začal dekryptovat dopředu stažené soubory... snad to nebude trvat dlouho. Zapínám nahrávání obrazovky.
 
-## 02:10
+## Pátek 02:10
 
 Všechno nainstalováno, tlačítko "PLAY" na Steamu chybí! Chvilka paniky... restart Steamu nepomáhá... snad to půjde spustit napřímo přes Starfield.exe.
 
@@ -22,12 +22,12 @@ Před spuštěním ještě kontroluji záznamy ve Windows registrech a složky v
 z Xbox verze, kterou mám staženou taky (tu ale nemám s předběžným přístupem). V domovské složce není nic... to mi jen potvrzuje, že si hra nejspíš
 vše zaregistruje a pozakládá až s prvním spuštěním (stejně se chovaly i předchozí hry na Creation Engine).
 
-## 02:15
+## Pátek 02:15
 
 Zkouším spustit hru přes Starfield.exe... a z obrazovky se na mě usmívá úvodní logo hry. Hra běží, ale já ji okamžitě vypínám a jdu se
 podívat na soubory.
 
-## 02:20
+## Pátek 02:20
 
 V domovské složce vznikl adresář pro uložené pozice a uživatelskou konfiguraci. Vše vypadá standardně. V adresáři hry je několik INI
 souborů a halda BA2 archivů. Nic, co by mělo znamenat revoluci v použitém enginu. Jsem ve známém prostředí...
@@ -38,7 +38,7 @@ STRINGS soubory, se kterými umím pracovat... výborně.
 Otevírám druhý archiv `Starfield - Interface.ba2` a hledám soubor pro překlad uživatelského rozhraní `translate_en.txt` a soubory pro konfiguraci
 fontů `fonts_en.swf` a `fontconfig_en.txt`. Všechno tam je tak, jak bych čekal... možná až na `fonts_en.gfx`, který vidím prvně.
 
-## 02:30
+## Pátek 02:30
 
 Zkouším vyextrahovat soubory na disk a ejhle - soubory mají velikost 0 bytů. Nástroj BAE bohužel selhal. Otevírám Nexus Mods, zda není
 k dispozici novější verze, než ta, kterou mám ještě z doby překladu Fallout 4. A hurá - nová verze BAE je dokonce jako jeden z prvních
@@ -46,7 +46,7 @@ nástrojů na Nexus Mods v relativně nově vzniklé sekci Starfield. Nová verz
 
 Mezitím mi na pozadí vypnulo OBS nahrávání obrazovky (o tom se ale dozvím až za několik hodin).
 
-## 02:40
+## Pátek 02:40
 
 Zkouším do hry hodit upravený `translate_en.txt`, abych zjistil, zda funguje standardní přepráskávání assetů. V souboru jsem si změnil
 nadpis tlačítka `PLAY` na `PH Squad ěščřžýáé`. První spuštění upravený název neukazuje... to jsem ale čekal. Chování je potřeba upravit
@@ -61,19 +61,19 @@ Spouštím hru a dvakrát hurá - z obrazovky na mě svití PH Squad a halda čt
 celkem dobře (stejná konvence, jako byla u Fallout 4). Pokud by tohle někdo hledal na webu, tak mu to najde spoustu nesmyslných
 nastavení navíc, které "jsou zaručeně potřeba".
 
-## 02:50
+## Pátek 02:50
 
 Zakládám překladatelský projekt a začínánm psát skripty, které jsou potřeba pro převod textů ze STRINGS souborů do GetText PO souborů
 (soubory pro překladatelské nástroje). Na vytežení textů zkouším knihovnu [beth-parser](https://www.npmjs.com/package/beth-parser),
 kterou jsem před třemi lety napsal. Funguje!
 
-## 03:30
+## Pátek 03:30
 
 Mám připravený projekt a vytažené texty do několika PO souborů rozdělených podle herních komponent. V tento moment jsem schopný spočítat
 velikost překladu - jde o 6000 NS. Monstrózní projekt, ale ne tak velký, jak se při sledování rozhovorů s Toddem Howardem zdálo. Navíc
 to je o 1000 NS méně, než má Baldurs Gate 3... ale DLC to určitě doženou :).
 
-## 03:50
+## Pátek 03:50
 
 Vzal jsem skript pro generování DeepL podkladů a kontroluji, zda ho bude nutné nějak upravovat. Skript transformuje překlady do nahrazuje
 klíčové výrazy entitami, které DeepL nechává nepřeložené a kouskuje překlad do souborů o maximální velikosti 1000000 znaků (limit DeepL).
@@ -82,52 +82,52 @@ Starfield se oproti Pillarsům liší v tom, že používá v překladech HTML -
 Ve výsledku končím se 17 soubory, které budu muset postupně přes uživatelské rozhraní DeepL nechat přeložit... každý soubor trvá několik
 minut, takže to je anabáze minimálně na hodinu.
 
-## 04:00
+## Pátek 04:00
 
 Prohnal jsem DeepLem první soubor a jsou tam slušné koniny... ale to nevadí. I to je jeden z účelů tohohle cvičení. Ostatně to dělám
 tak trošku pod hlavičkou mého projektu [translator-test](https://prekladyher.github.io/translator-test/).
 
-## 04:30
+## Pátek 04:30
 
 Teď mám konečně čas si zkusit hru zahrát. Procházím úvod a zjišťuji, že hráčova postava nemluví. Na to dost lidí u předchozích her
 nadávalo, tak je to fajn.
 
-## 05:00
+## Pátek 05:00
 
 Proháním postupně zbylé soubory přes DeepL a pomalu to balím. Ještě vytahuji fonty pomocí JPEXS nástroje do TTF a posílám je Flu,
 zda by mi tam mohla pomocí Font Forge přidat české znaky `áčďéěíňóřšťúůýžÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ`.
 
-Jsem příliš unavený, abych byl produktivní... jdu spát.
+Jsem příliš unavený, abych byl produktivní... jdu spát. Je dobře, že jsem si v práci vzal na dnešek dovolenou.
 
-## 09:00
+## Pátek 09:00
 
 Vstávám... moc spánku za sebou nemám, ale chci to dodělat. Při rychlém pohledu na "konkurenci" vidím, že nikdo nebyl takový blázen,
 že by to už měl hotové. To je dobře.
 
 
-## 09:30
+## Pátek 09:30
 
 Pokračuji, kde jsem skončil... dokončuji skripty pro sestavení STRINGS souborů. Opět za pomoci mé knihovny, takže k tomu nepotřebuji
 žádné externí nástroje.
 
-## 10:00
+## Pátek 10:00
 
 Flu mi posílá upravené fonty. Otevírám JPEXS a doplňují importuji české znaky... vypadá to dobře. Spouštím hru se svým `PH Squad ěščřžýáíé`
 v naději, že uvidím české znaky, ale to se neděje. Pokouším se doplňovat další hovadiny do `StarfieldCustom.ini`, v naději, že
 můj minimalistický obsah je možná až moc minimalistický. Nefunguje nic.
 
-## 10:10
+## Pátek 10:10
 
 Vzpomněl jsem si na záhadný soubor `fonts_en.gfx`... a hele, ono to jde otevřít v JPEXS a obsah vypadá stejně jako SWF. Výborně,
 provádím stejnou úpravu jako u SWF, ukládám změny a spouštím hru znovu. Haleluja, české fonty fungují! V konfiguraci pro fonty
 `fontconfig_en.txt` přidávám povolené znaky pro jméno hráčské postavy.
 
-## 10:30
+## Pátek 10:30
 
 Jdeme do finále - už chybí jen interface. Tenhle soubor je dostatečně malý na to, aby se to dalo prohnat webovým formulářem DeepL.
 Malinko upravuji formátování, kopíruji text a na výstup nemusím čekat ani tak dlouho.
 
-## 10:40
+## Pátek 10:40
 
 Spouštím kompletně přeloženou hru. Hlavní menu nic moc... přeloženého toho moc není. Někde se asi stala chyba. Nastavení hry ale
 vypadá dobře - tam je vše v pořádku. Soubor `Translate_en.txt` bude nutné ještě doladit.
@@ -135,36 +135,36 @@ vypadá dobře - tam je vše v pořádku. Soubor `Translate_en.txt` bude nutné 
 Flu si vzpomněla, že DeepL "nemá rád" slova zapsaná kapitálkami. Překladač je bere za klíčové pojmy, které se nemají překládat.
 A v uživatelském rozhraní hry je každý druhý výraz kapitálkami. No nic... jdeme upravovat ručně to, co nás nejvíce pálí do očí.
 
-## 11:00
+## Pátek 11:00
 
 Po vyšších desítkách ručních oprav je to dostatečně dobré. Plnohodnotný překlad není naše priorita. Připravuji ZIP balíček
 a přemýšlíme kam ho nahrát. Nechceme to mít na profilu překladu.
 
-## 12:00
+## Pátek 12:00
 
 Nakonec po domluvě v týmu soubor nahrávám pod projekt `translator-test` (ostatně tam i patří) a připravuji novinku na profil
 překladu, kde chci informovat o tom, že náš překlad začíná. Mezitím hru s naším strojovým překladem začíná hrát na Twitchi Karporace.
 
-## 13:00
+## Pátek 13:00
 
 Náš překlad očividně rozbil animace ve hře... nejdříve se takovému nařčení bráním, ale na streamu Karporace to bylo jasně
 prokázané - s překladem je to rozbité, bez překladu to funguje.
 
 Začínám metodou půlení intervalů hledat ten jeden překlad mezi 190 tisíci dalších, co za to může.
 
-## 13:30
+## Pátek 13:30
 
 Hru jsem musel spustit a vypnout snad stokrát, ale špatný překlad jsem našel. Jde o referenci na skeleton.rig soubor, kterou
 DeepL chybně přeložil. Upravuji skripty pro sestavování překladu, aby si nevšímal záznamů, co vypadají jako identifikátor,
 nebo cesta (až později mě napadlo, že by bylo vhodnější tohle tahat z ostatních oficiálních překladů).
 
-## 13:45
+## Pátek 13:45
 
 Vytvářím novou verzi, kterou nahrávám na web. Vše se zdá, že funguje tak, jak má. Při opravě jsem si ale všiml, že mi zpracování
 DeepL překladu zahodilo u některých překladů odřádkování. Na to se ještě kouknu, i když do hry to má asi minimální vliv (nejspíš
 se to projeví u terminálů a knih).
 
-## 14:00
+## Pátek 14:00
 
 Upravil jsem skript pro přípravu DeepL podkladů tak, aby odřádkování změnil na entitu, kterou mi DeepL nezahodí. Jiným skriptem
 jsem si vyfiltroval záznamy, kterých se chyba týká - celkem 3000 záznamů. Soubory proháním DeepL a aktualizuji překlad... tím
