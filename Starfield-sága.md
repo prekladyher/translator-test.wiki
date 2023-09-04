@@ -26,21 +26,21 @@ Všechno nainstalováno, tlačítko "PLAY" na Steamu chybí! Chvilka paniky... r
 
 Před spuštěním ještě kontroluji záznamy ve Windows registrech a složky v `~/Documents/My Games`. V registrech je několik Starfield záznamů,
 ale všechny jsou z Xbox verze, kterou mám staženou taky (tu ale nemám s předběžným přístupem). V domovské složce není nic... to mi jen
-potvrzuje, že si hra nejspíš vše zaregistruje a pozakládá až s prvním spuštěním (stejně se chovaly i předchozí hry na Creation Engine).
+potvrzuje, že si hra nejspíš vše registruje a zakládá až s prvním spuštěním (stejně se chovaly i předchozí hry na Creation Engine).
 
 ![image](https://github.com/prekladyher/translator-test/assets/2012726/780232fc-c6de-4ca6-b117-23c5e6e52ee9)
 
 
 ## Pátek 02:15
 
-Zkouším spustit hru přes Starfield.exe... a z obrazovky se na mě usmívá úvodní logo hry. Hra běží, ale já ji okamžitě vypínám a jdu se
+Zkouším spustit hru přes `Starfield.exe`... a z obrazovky se na mě usmívá úvodní logo hry. Hra běží, ale já ji okamžitě vypínám a jdu se
 podívat na soubory.
 
 
 ## Pátek 02:20
 
 V domovské složce vznikl adresář pro uložené pozice a uživatelskou konfiguraci. Vše vypadá standardně. V adresáři hry je několik INI
-souborů a halda BA2 archivů. Nic, co by mělo znamenat revoluci v použitém enginu. Jsem ve známém prostředí...
+souborů a halda BA2 archivů. Nic, co by mělo znamenat revoluci v použitém enginu. Pohybuji se tedy ve známém prostředí...
 
 Zkouším otevřít archiv `Starfield - Localization.ba2` v nástroji Bethesda Archive Extractor a skutečně se mi načte obsah. Vidím standardní
 STRINGS soubory, se kterými umím pracovat... výborně.
@@ -53,7 +53,7 @@ fontů `fonts_en.swf` a `fontconfig_en.txt`. Všechno tam je tak, jak bych čeka
 
 ## Pátek 02:30
 
-Zkouším vyextrahovat soubory na disk a ejhle - soubory mají velikost 0 bytů. Nástroj BAE bohužel selhal. Otevírám Nexus Mods, zda není
+Zkouším extrahovat soubory na disk a ejhle - soubory mají velikost 0 bytů. Nástroj BAE bohužel selhal. Otevírám Nexus Mods, zda není
 k dispozici novější verze, než ta, kterou mám ještě z doby překladu Fallout 4. A hurá - nová verze BAE je dokonce jako jeden z prvních
 nástrojů na Nexus Mods v relativně nově vzniklé sekci Starfield. Nová verze funguje a potřebné soubory mám vytažené.
 
@@ -71,14 +71,14 @@ v nastavení. Do domovské složky dávám `StarfieldCustom.ini` s minimalistick
 bInvalidateOlderFiles=1
 ```
 
-Spouštím hru a dvakrát hurá - z obrazovky na mě svití PH Squad a halda čtverečků. Zdá se, že jsem si tipl názve souboru a jeho obsah
-celkem dobře (stejná konvence, jako byla u Fallout 4). Pokud by tohle někdo hledal na webu, tak mu to najde spoustu nesmyslných
+Spouštím hru a dvakrát hurá - z obrazovky na mě svití PH Squad a halda čtverečků. Zdá se, že jsem si tipl název souboru a jeho obsah
+celkem dobře (stejná konvence byla u Fallout 4). Pokud by tohle někdo hledal na webu, tak mu to najde spoustu nesmyslných
 nastavení navíc, které "jsou zaručeně potřeba".
 
 
 ## Pátek 02:50
 
-Zakládám překladatelský projekt a začínánm psát skripty, které jsou potřeba pro převod textů ze STRINGS souborů do GetText PO souborů
+Zakládám překladatelský projekt a začínám psát skripty, které jsou potřeba pro převod textů ze STRINGS souborů do GetText PO souborů
 (soubory pro překladatelské nástroje). Na vytežení textů zkouším knihovnu [beth-parser](https://www.npmjs.com/package/beth-parser),
 kterou jsem před třemi lety napsal. Funguje!
 
@@ -92,9 +92,10 @@ to je o 1000 NS méně, než má Baldurs Gate 3... ale DLC to určitě doženou 
 
 ## Pátek 03:50
 
-Vzal jsem skript pro generování DeepL podkladů a kontroluji, zda ho bude nutné nějak upravovat. Skript transformuje nahrazuje klíčové
-výrazy entitami, které DeepL nechává nepřeložené a kouskuje překlad do souborů o maximální velikosti 1000000 znaků (limit DeepL).
-Starfield se oproti Pillarsům liší v tom, že používá v překladech HTML - musím skript tedy malinko upravit.
+Z projektu pro překlad Pillars of Eternity II jsem vzal skript pro generování DeepL podkladů a kontroluji, zda ho bude nutné nějak
+upravovat. Skript transformuje nahrazuje klíčové výrazy entitami, které DeepL nechává nepřeložené a kouskuje překlad do souborů
+o maximální velikosti 1000000 znaků (limit DeepL). Starfield se oproti Pillarsům liší v tom, že používá v překladech HTML - musím
+skript tedy malinko upravit.
 
 Ve výsledku končím se 17 soubory, které budu muset postupně přes uživatelské rozhraní DeepL nechat přeložit... každý soubor trvá několik
 minut, takže to je anabáze minimálně na hodinu.
@@ -138,12 +139,11 @@ Pokračuji, kde jsem skončil... dokončuji skripty pro sestavení STRINGS soubo
 
 ## Pátek 10:00
 
-Flu mi posílá upravené fonty. Otevírám JPEXS a doplňují importuji české znaky... vypadá to dobře. Spouštím hru se svým `PH Squad ěščřžýáíé`
+Flu mi posílá upravené fonty. Otevírám JPEXS a importuji české znaky... vypadá to dobře. Spouštím hru se svým `PH Squad ěščřžýáíé`
 v naději, že uvidím české znaky, ale to se neděje. Pokouším se doplňovat další hovadiny do `StarfieldCustom.ini` v naději, že
 můj minimalistický obsah je možná až moc minimalistický. Nefunguje nic.
 
 ![image](https://github.com/prekladyher/translator-test/assets/2012726/d58c12bc-2c82-4888-af7a-64536d43991a)
-
 
 
 ## Pátek 10:10
@@ -247,4 +247,3 @@ Squiee obviňuje Pařanský ráj z ukradení překladu. Nevšimla si, že ten "j
 zkopírovaný od nás. Píšu jí o tom komentář pod video, kde ji zároveň pošťouchnu ohledně fontů... komentář mi smazala :/.
 
 Beru popcorn a jdu sledovat, co se bude dít dál.
-
