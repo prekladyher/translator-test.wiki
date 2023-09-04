@@ -116,6 +116,8 @@ nadávalo, tak je to fajn.
 Proháním postupně zbylé soubory přes DeepL a pomalu to balím. Ještě vytahuji fonty pomocí JPEXS nástroje do TTF a posílám je Flu,
 zda by mi tam mohla pomocí Font Forge přidat české znaky `áčďéěíňóřšťúůýžÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ`.
 
+![image](https://github.com/prekladyher/translator-test/assets/2012726/8a181734-f490-49c1-9e3a-6688f6b04d91)
+
 Jsem příliš unavený, abych byl produktivní... jdu spát. Je dobře, že jsem si v práci vzal na dnešek dovolenou.
 
 
@@ -159,7 +161,7 @@ Malinko upravuji formátování, kopíruji text a na výstup nemusím čekat ani
 ## Pátek 10:40
 
 Spouštím kompletně přeloženou hru. Hlavní menu nic moc... přeloženého toho moc není. Někde se asi stala chyba. Nastavení hry ale
-vypadá dobře - tam je vše v pořádku. Soubor `Translate_en.txt` bude nutné ještě doladit.
+vypadá dobře - tam je vše v pořádku. Soubor `translate_en.txt` bude nutné ještě doladit.
 
 Flu si vzpomněla, že DeepL "nemá rád" slova zapsaná kapitálkami. Překladač je bere za klíčové pojmy, které se nemají překládat.
 A v uživatelském rozhraní hry je každý druhý výraz kapitálkami. No nic... jdeme upravovat ručně to, co nás nejvíce pálí do očí.
@@ -225,7 +227,7 @@ ono toho zase moc vymyslet nejde. Nicméně má asi nějakou překladovou pamě�
 ## Neděle 10:00
 
 Vychází čeština od Pařanského ráje. Stahuji a koukám, jak ji dělali. Soubor s nastavením je totožný, to se dalo čekat. Překlad
-uživatelského rozhraní `Translate_en.txt` je 1:1 ten od nás, stejně tak fonty. Hlavní soubory překladu mají koncovku velkými
+uživatelského rozhraní `translate_en.txt` je 1:1 ten od nás, stejně tak fonty. Hlavní soubory překladu mají koncovku velkými
 písmeny - museli to prohnat nějakým starším nástrojem, Starfield má vše malými.
 
 Překlad jako takový se od toho našeho liší v základním souboru s 48000 řádky ve zhruba 28000 řádcích. S překladem od Squiee se
