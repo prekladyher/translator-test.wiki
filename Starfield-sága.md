@@ -238,7 +238,7 @@ uživatelského rozhraní `translate_en.txt` je 1:1 ten od nás, stejně tak fon
 písmeny - museli to prohnat nějakým starším nástrojem, Starfield má vše malými.
 
 Překlad jako takový se od toho našeho liší v základním souboru s 48000 řádky ve zhruba 28000 řádcích. S překladem od Squiee se
-liší 2600 řádcích. Celkem zajímavá shoda na to, že čistý DeepL z angličtiny je ten náš :).
+liší v 2600 řádcích. Celkem zajímavá shoda na to, že čistý DeepL z angličtiny je ten náš :).
 
 ## Neděle večer
 
