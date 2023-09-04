@@ -185,11 +185,11 @@ překladu, kde chci informovat o tom, že náš překlad začíná. Mezitím hru
 ## Pátek 13:00
 
 Náš překlad očividně rozbil animace ve hře... nejdříve se takovému nařčení bráním, ale na streamu Karporace to bylo jasně
-prokázané - s překladem je to rozbité, bez překladu to funguje. Bethesda je v tom tentokár nevinně :).
+vidět - s překladem je to rozbité, bez překladu to funguje. Bethesda je v tom tentokár nevinně :).
 
 ![image](https://github.com/prekladyher/translator-test/assets/2012726/fd8800c0-df0f-44a6-9245-926302f3296a)
 
-Začínám metodou půlení intervalů hledat ten jeden překlad mezi 190 tisíci dalších, co za to může.
+Začínám metodou půlení intervalů mezi 190 tisíci řádky hledat ten jeden, který za to může.
 
 
 ## Pátek 13:30
@@ -201,11 +201,10 @@ nebo cesta (až později mě napadlo, že by bylo vhodnější tohle tahat z ost
 ![image](https://github.com/prekladyher/translator-test/assets/2012726/4cd0edcb-e2a6-4a1c-8b22-89191448ac9c)
 
 
-
 ## Pátek 13:45
 
 Vytvářím novou verzi, kterou nahrávám na web. Vše se zdá, že funguje tak, jak má. Při opravě jsem si ale všiml, že mi zpracování
-DeepL překladu zahodilo u některých překladů odřádkování. Na to se ještě kouknu, i když do hry to má asi minimální vliv (nejspíš
+DeepL překladu zahodilo u některých překladů odřádkování. Na to se ještě kouknu, i když do hry to bude mít minimální vliv (nejspíš
 se to projeví u terminálů a knih).
 
 
