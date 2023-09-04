@@ -101,8 +101,8 @@ minut, takže to je anabáze minimálně na hodinu.
 
 ## Pátek 04:00
 
-Prohnal jsem DeepLem první soubor a jsou tam slušné koniny... ale to nevadí. I to je jeden z účelů tohohle cvičení. Ostatně to dělám
-tak trošku pod hlavičkou mého projektu [translator-test](https://prekladyher.github.io/translator-test/).
+Prohnal jsem DeepLem první soubor a jsou tam slušné koniny... ale to nevadí. I to je jeden z cílů tohohle cvičení. Ostatně to dělám
+tak trošku pod hlavičkou projektu [translator-test](https://prekladyher.github.io/translator-test/).
 
 
 ## Pátek 04:30
