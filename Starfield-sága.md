@@ -115,7 +115,7 @@ nadávalo, tak je to fajn.
 ## Pátek 05:00
 
 Proháním postupně zbylé soubory přes DeepL a pomalu to balím. Ještě vytahuji fonty pomocí JPEXS nástroje do TTF a posílám je Flu,
-zda by mi tam mohla pomocí Font Forge přidat české znaky `áčďéěíňóřšťúůýžÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ`.
+zda by mi tam mohla pomocí FontForge přidat české znaky `áčďéěíňóřšťúůýžÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ`.
 
 ![image](https://github.com/prekladyher/translator-test/assets/2012726/8a181734-f490-49c1-9e3a-6688f6b04d91)
 
