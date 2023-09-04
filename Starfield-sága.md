@@ -21,7 +21,7 @@ Jsou dvě hodiny a Steam začal dekryptovat dopředu stažené soubory... snad t
 
 ## Pátek 02:10
 
-Všechno nainstalováno, tlačítko "PLAY" na Steamu chybí! Chvilka paniky... restart Steamu nepomáhá... snad to půjde spustit napřímo přes Starfield.exe.
+Všechno nainstalováno, tlačítko "PLAY" na Steamu chybí! Chvilka paniky... restart Steamu nepomáhá... snad to půjde spustit napřímo přes `Starfield.exe`.
 
 Před spuštěním ještě kontroluji záznamy ve Windows registrech a složky v `~/Documents/My Games`. V registrech je několik Starfield záznamů,
 ale všechny jsou z Xbox verze, kterou mám staženou taky (tu ale nemám s předběžným přístupem). V domovské složce není nic... to mi jen
@@ -193,9 +193,12 @@ Začínám metodou půlení intervalů hledat ten jeden překlad mezi 190 tisíc
 
 ## Pátek 13:30
 
-Hru jsem musel spustit a vypnout snad stokrát, ale špatný překlad jsem našel. Jde o referenci na skeleton.rig soubor, kterou
+Hru jsem musel spustit a vypnout snad stokrát, ale špatný překlad jsem našel. Jde o referenci na `skeleton.rig` soubor, kterou
 DeepL chybně přeložil. Upravuji skripty pro sestavování překladu, aby si nevšímal záznamů, co vypadají jako identifikátor,
 nebo cesta (až později mě napadlo, že by bylo vhodnější tohle tahat z ostatních oficiálních překladů).
+
+![image](https://github.com/prekladyher/translator-test/assets/2012726/4cd0edcb-e2a6-4a1c-8b22-89191448ac9c)
+
 
 
 ## Pátek 13:45
