@@ -98,7 +98,8 @@ o maximální velikosti 1000000 znaků (limit DeepL). Starfield se oproti Pillar
 skript tedy malinko upravit.
 
 Ve výsledku končím se 17 soubory, které budu muset postupně přes uživatelské rozhraní DeepL nechat přeložit... každý soubor trvá několik
-minut, takže to je anabáze minimálně na hodinu.
+minut, takže to je anabáze minimálně na hodinu. Využít strojové rozhraní (DeepL API) bohužel není možnost, protože to by u takto velkého
+překladu člověka finančně zruinovalo.
 
 
 ## Pátek 04:00
