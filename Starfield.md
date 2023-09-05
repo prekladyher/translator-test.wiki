@@ -6,11 +6,11 @@ Podkladový projekt pro vyhodnocení kvalit DeepL překladu:
 * DeepL z angličtiny: [starfield-deepl-en-0.0.3.zip](https://github.com/prekladyher/translator-test/files/12525686/starfield-deepl-en-0.0.3.zip)
 * DeepL z polštiny: [starfield-deepl-pl-0.0.3.zip](https://github.com/prekladyher/translator-test/files/12525688/starfield-deepl-pl-0.0.3.zip)
 
-Pokud by někdo měl chuť kvalitativně porovnat zmíněné výstupy, tak dejte vědět. Cílem je zjistit, zda překlad z polštiny (kde překladatelé
-řeší podobné problémy jako my) je lepší. V rámci DeepL jde překlad z polštiny do češtiny velmi pravděpodobně přes angličtinu, takže to asi
-velká výhra nebude.
-
 ---
 
 Ve verzi 0.0.3 jsme opravili pár chyb při sestavování finálního překladu a přidali variantu vycházející z polského DeepL překladu.
 Další úpravy neplánujeme dělat.
+
+Pokud by někdo měl chuť kvalitativně porovnat zmíněné výstupy, tak dejte vědět. Cílem je zjistit, zda překlad z polštiny (kde překladatelé
+řeší podobné problémy jako my) je lepší. V rámci DeepL jde překlad z polštiny do češtiny velmi pravděpodobně přes angličtinu, takže to asi
+velká výhra nebude.
