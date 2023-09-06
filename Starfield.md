@@ -15,6 +15,9 @@ Další úpravy neplánujeme dělat.
 
 Ve verzi 0.0.4 jsme opravili chybu skriptu pro generování překladu, který zanechával některé řetězce nepřeložené (narozdíl od verze 0.0.2).
 
+---
+
 Pokud by někdo měl chuť kvalitativně porovnat zmíněné výstupy, tak dejte vědět. Cílem je zjistit, zda překlad z polštiny (kde překladatelé
 řeší podobné problémy jako my) je lepší. V rámci DeepL jde překlad z polštiny do češtiny velmi pravděpodobně přes angličtinu, takže to asi
-velká výhra nebude.
+velká výhra nebude. Nicméně i na malém vzorku je vidět, že polský překlad má některé věty přetransformované do neutrálního tvaru vůči pohlaví
+hráče a NPC (takže ve výsledku může být možná kostrbatější, ale správnější a bližší tomu, co budeme vytvářet při skutečném překladu).
